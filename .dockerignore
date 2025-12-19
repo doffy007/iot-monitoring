@@ -1,0 +1,64 @@
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Go build artifacts
+/api
+/worker
+/bin
+/build
+/dist
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test files
+*_test.go
+*.test
+*.out
+coverage.*
+*.coverprofile
+
+# Dependencies (will be downloaded in Docker)
+vendor/
+go.sum
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Documentation files (not needed in container)
+README.md
+LICENSE
+*.pdf
+docs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
